@@ -1,0 +1,1 @@
+print("Atomic XAU Bot starting...")
